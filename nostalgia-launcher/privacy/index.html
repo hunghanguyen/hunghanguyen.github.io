@@ -58,10 +58,11 @@
           <li><a href="#vi-tong-quan">1. Tổng quan</a></li>
           <li><a href="#vi-cuc-bo">2. Dữ liệu xử lý trên thiết bị</a></li>
           <li><a href="#vi-quang-cao">3. Quảng cáo</a></li>
-          <li><a href="#vi-chan-doan">4. Báo cáo sự cố và thống kê</a></li>
-          <li><a href="#vi-tre-em">5. Trẻ em</a></li>
-          <li><a href="#vi-luu-giu">6. Lưu giữ và xoá dữ liệu</a></li>
-          <li><a href="#vi-thay-doi">7. Thay đổi và liên hệ</a></li>
+          <li><a href="#vi-mua-hang">4. Mua trong ứng dụng</a></li>
+          <li><a href="#vi-chan-doan">5. Báo cáo sự cố và thống kê</a></li>
+          <li><a href="#vi-tre-em">6. Trẻ em</a></li>
+          <li><a href="#vi-luu-giu">7. Lưu giữ và xoá dữ liệu</a></li>
+          <li><a href="#vi-thay-doi">8. Thay đổi và liên hệ</a></li>
         </ol>
       </nav>
       <nav class="toc" data-only="en" lang="en" aria-label="Contents">
@@ -70,10 +71,11 @@
           <li><a href="#en-overview">1. Overview</a></li>
           <li><a href="#en-on-device">2. Data processed on your device</a></li>
           <li><a href="#en-ads">3. Advertising</a></li>
-          <li><a href="#en-diagnostics">4. Crash reports and usage statistics</a></li>
-          <li><a href="#en-children">5. Children</a></li>
-          <li><a href="#en-retention">6. Data retention and deletion</a></li>
-          <li><a href="#en-changes">7. Changes and contact</a></li>
+          <li><a href="#en-purchases">4. In-app purchase</a></li>
+          <li><a href="#en-diagnostics">5. Crash reports and usage statistics</a></li>
+          <li><a href="#en-children">6. Children</a></li>
+          <li><a href="#en-retention">7. Data retention and deletion</a></li>
+          <li><a href="#en-changes">8. Changes and contact</a></li>
         </ol>
       </nav>
 
@@ -96,7 +98,7 @@
           </ul>
 
           <h2 id="vi-quang-cao">3. Quảng cáo</h2>
-          <p>Nostalgia Launcher là ứng dụng miễn phí, có quảng cáo do <strong>Google AdMob</strong> cung cấp. Quảng cáo chỉ xuất hiện ở các màn hình phụ như Cài đặt, Tuỳ biến ô và Kho giao diện — <strong>không bao giờ</strong> xuất hiện trên màn hình Start hoặc danh sách ứng dụng.</p>
+          <p>Nostalgia Launcher là ứng dụng miễn phí, có quảng cáo do <strong>Google AdMob</strong> cung cấp. Bạn có thể bỏ toàn bộ quảng cáo bằng gói mua một lần (xem mục 4). Quảng cáo chỉ xuất hiện ở các màn hình phụ như Cài đặt, Tuỳ biến ô và Kho giao diện — <strong>không bao giờ</strong> xuất hiện trên màn hình Start hoặc danh sách ứng dụng.</p>
           <ul>
             <li>Trước khi tải quảng cáo, ứng dụng dùng nền tảng xin đồng ý của Google (User Messaging Platform) để hỏi ý kiến bạn ở những nơi pháp luật yêu cầu, như Khu vực Kinh tế Châu Âu, Vương quốc Anh và một số bang của Hoa Kỳ.</li>
             <li>Khi quảng cáo được phép hoạt động, Google AdMob có thể thu thập và xử lý dữ liệu thiết bị để hiển thị, đo lường và chống gian lận quảng cáo, gồm <strong>mã nhận dạng quảng cáo (Advertising ID)</strong>, địa chỉ IP, thông tin thiết bị, tương tác với quảng cáo và thông tin chẩn đoán.</li>
@@ -104,14 +106,24 @@
             <li>Tìm hiểu cách Google sử dụng dữ liệu: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a> và <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</li>
           </ul>
 
-          <h2 id="vi-chan-doan">4. Báo cáo sự cố và thống kê sử dụng</h2>
+          <h2 id="vi-mua-hang">4. Mua trong ứng dụng (Bỏ quảng cáo)</h2>
+          <p>Nostalgia Launcher có gói mua một lần <strong>Bỏ quảng cáo</strong> qua hệ thống thanh toán của <strong>Google Play</strong>. Gói này bỏ toàn bộ quảng cáo và mở khoá các theme, gói ảnh nền và hiệu ứng Live Tile.</p>
+          <ul>
+            <li><strong>Thanh toán do Google Play xử lý.</strong> Chúng tôi không nhận và không lưu số thẻ hay thông tin thanh toán của bạn.</li>
+            <li>Ứng dụng chỉ nhận từ Google Play trạng thái giao dịch (đã mua, đang chờ thanh toán, đã hoàn tiền) cùng mã giao dịch để xác nhận đơn hàng với Google, rồi lưu trạng thái “đã mua” <strong>trên thiết bị</strong>. Thông tin này không được gửi tới máy chủ của chúng tôi và không có trong file sao lưu.</li>
+            <li>Khi cài lại ứng dụng hoặc đổi thiết bị, giao dịch được khôi phục theo tài khoản Google của bạn (tự động hoặc qua <strong>Cài đặt › Khôi phục giao dịch mua</strong>).</li>
+            <li>Hoàn tiền theo chính sách của Google Play. Nếu giao dịch được hoàn tiền hoặc huỷ, quảng cáo sẽ hiển thị lại.</li>
+            <li>Google xử lý dữ liệu thanh toán theo <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a> và <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener noreferrer">Thông báo quyền riêng tư của Google Payments</a>.</li>
+          </ul>
+
+          <h2 id="vi-chan-doan">5. Báo cáo sự cố và thống kê sử dụng</h2>
           <p>Để giữ ứng dụng ổn định, phát hiện lỗi sớm và cải thiện tính năng, Nostalgia Launcher dùng <strong>Firebase Crashlytics</strong> và <strong>Firebase Analytics</strong> của Google. Hai dịch vụ này <strong>luôn bật</strong> trong bản phát hành và hoạt động độc lập với quảng cáo.</p>
 
           <h3>Dữ liệu thu thập và mục đích</h3>
           <ul>
             <li><strong>Báo cáo sự cố (Crashlytics).</strong> Thu thập thông tin lỗi khi ứng dụng gặp sự cố, phiên bản ứng dụng và Android, trạng thái cơ bản của thiết bị và một mã cài đặt ngẫu nhiên, nhằm tìm nguyên nhân lỗi và cải thiện độ ổn định.</li>
             <li><strong>Thống kê sử dụng (Analytics).</strong> Ứng dụng chủ động ghi nhận một số ít sự kiện ở mức tính năng — chọn phong cách Classic hoặc Modern, chọn hiệu ứng Live Tile, mở khoá nội dung bằng quảng cáo có thưởng, kết quả thành công hay thất bại khi xuất hoặc nhập bản sao lưu — để đo độ tin cậy và cải thiện trải nghiệm. <strong>Ứng dụng không bao giờ ghi nhận hay gửi tên các ứng dụng bạn cài đặt, nội dung thông báo, danh bạ, ảnh cá nhân hay tên widget.</strong></li>
-            <li><strong>Thông tin Firebase tự động thu thập.</strong> Ngoài các sự kiện trên, Firebase Analytics tự động ghi nhận một số thông tin chung: một mã cài đặt ngẫu nhiên của ứng dụng (không phải mã nhận dạng quảng cáo), các sự kiện như lần mở đầu tiên, phiên sử dụng và cập nhật ứng dụng, model thiết bị, phiên bản Android, ngôn ngữ, và quốc gia/khu vực gần đúng suy ra từ địa chỉ IP. Các dữ liệu này không gắn với tên, email hay danh tính của bạn.</li>
+            <li><strong>Thông tin Firebase tự động thu thập.</strong> Ngoài các sự kiện trên, Firebase Analytics tự động ghi nhận một số thông tin chung: một mã cài đặt ngẫu nhiên của ứng dụng (không phải mã nhận dạng quảng cáo), các sự kiện như lần mở đầu tiên, phiên sử dụng và cập nhật ứng dụng, model thiết bị, phiên bản Android, ngôn ngữ, quốc gia/khu vực gần đúng suy ra từ địa chỉ IP, và sự kiện mua trong ứng dụng (sản phẩm, giá) khi có giao dịch. Các dữ liệu này không gắn với tên, email hay danh tính của bạn.</li>
           </ul>
 
           <h3>Không dùng cho quảng cáo, không bán hay chia sẻ</h3>
@@ -127,13 +139,13 @@
             <li>Chính sách quyền riêng tư của Firebase và Google: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a> và <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</li>
           </ul>
 
-          <h2 id="vi-tre-em">5. Trẻ em</h2>
+          <h2 id="vi-tre-em">6. Trẻ em</h2>
           <p>Nostalgia Launcher <strong>không dành cho trẻ em dưới 13 tuổi</strong> (hoặc độ tuổi tối thiểu tương đương theo luật địa phương). Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em.</p>
 
-          <h2 id="vi-luu-giu">6. Lưu giữ và xoá dữ liệu</h2>
+          <h2 id="vi-luu-giu">7. Lưu giữ và xoá dữ liệu</h2>
           <p>Bố cục, tuỳ biến, ảnh đã nhập và cài đặt của ứng dụng đều được lưu trên thiết bị của bạn. Bạn có thể xoá toàn bộ dữ liệu này bất cứ lúc nào bằng cách chọn <strong>Xoá dữ liệu</strong> trong phần thông tin ứng dụng của Cài đặt Android, hoặc gỡ cài đặt Nostalgia Launcher. Các file sao lưu đã xuất do bạn tự quản lý tại vị trí bạn đã chọn.</p>
 
-          <h2 id="vi-thay-doi">7. Thay đổi chính sách và liên hệ</h2>
+          <h2 id="vi-thay-doi">8. Thay đổi chính sách và liên hệ</h2>
           <p>Chúng tôi có thể cập nhật chính sách này khi tính năng hoặc quy định thay đổi. Phiên bản mới nhất luôn được đăng tại trang này cùng ngày hiệu lực.</p>
           <p>Mọi câu hỏi về quyền riêng tư, vui lòng liên hệ <a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a>.</p>
         </article>
@@ -156,7 +168,7 @@
           </ul>
 
           <h2 id="en-ads">3. Advertising</h2>
-          <p>Nostalgia Launcher is free and supported by ads from <strong>Google AdMob</strong>. Ads appear only on secondary screens such as Settings, Customize tile and the Theme gallery — <strong>never</strong> on the Start screen or the app list.</p>
+          <p>Nostalgia Launcher is free and supported by ads from <strong>Google AdMob</strong>. You can remove all ads with a one-time purchase (see section 4). Ads appear only on secondary screens such as Settings, Customize tile and the Theme gallery — <strong>never</strong> on the Start screen or the app list.</p>
           <ul>
             <li>Before loading ads, the app uses Google's consent platform (User Messaging Platform) to ask for your consent where the law requires it, such as the European Economic Area, the United Kingdom and certain US states.</li>
             <li>When ads are allowed, Google AdMob may collect and process device data to serve, measure and prevent fraud in ads, including the <strong>advertising ID</strong>, IP address, device information, ad interactions and diagnostics.</li>
@@ -164,14 +176,24 @@
             <li>Learn how Google uses data: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</li>
           </ul>
 
-          <h2 id="en-diagnostics">4. Crash reports and usage statistics</h2>
+          <h2 id="en-purchases">4. In-app purchase (Remove ads)</h2>
+          <p>Nostalgia Launcher offers a one-time <strong>Remove ads</strong> purchase through <strong>Google Play</strong> billing. It removes all ads and unlocks every theme, wallpaper pack and Live Tile effect.</p>
+          <ul>
+            <li><strong>Payments are processed by Google Play.</strong> We never receive or store your card number or payment details.</li>
+            <li>The app only receives the purchase status from Google Play (purchased, pending, refunded) and a purchase token used to confirm the order with Google, and stores the “purchased” status <strong>on your device</strong>. This information is not sent to our servers and is not included in backups.</li>
+            <li>If you reinstall the app or switch devices, your purchase is restored through your Google account (automatically or via <strong>Settings › Restore purchase</strong>).</li>
+            <li>Refunds follow Google Play’s policies. If a purchase is refunded or cancelled, ads will show again.</li>
+            <li>Google handles payment data under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener noreferrer">Google Payments Privacy Notice</a>.</li>
+          </ul>
+
+          <h2 id="en-diagnostics">5. Crash reports and usage statistics</h2>
           <p>To keep the app stable, catch errors early and improve features, Nostalgia Launcher uses Google's <strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong>. Both are <strong>always on</strong> in release versions and work independently of advertising.</p>
 
           <h3>What is collected and why</h3>
           <ul>
             <li><strong>Crash reports (Crashlytics).</strong> Error details when the app crashes, app and Android version, basic device state and a random installation ID, used to find the cause of crashes and improve stability.</li>
             <li><strong>Usage statistics (Analytics).</strong> The app itself logs only a small set of feature-level events — choosing the Classic or Modern style, choosing a Live Tile effect, unlocking content with a rewarded ad, and whether a backup export or import succeeded — used to measure reliability and improve the experience. <strong>The app never records or sends the names of apps you install, notification content, contacts, personal photos or widget names.</strong></li>
-            <li><strong>Information Firebase collects automatically.</strong> In addition to those events, Firebase Analytics automatically records some general information: a random app installation ID (not the advertising ID), events such as first open, sessions and app updates, device model, Android version, language, and approximate country or region derived from your IP address. This data is not linked to your name, email or identity.</li>
+            <li><strong>Information Firebase collects automatically.</strong> In addition to those events, Firebase Analytics automatically records some general information: a random app installation ID (not the advertising ID), events such as first open, sessions and app updates, device model, Android version, language, approximate country or region derived from your IP address, and in-app purchase events (product, price) when a purchase is made. This data is not linked to your name, email or identity.</li>
           </ul>
 
           <h3>Not used for advertising, never sold or shared</h3>
@@ -187,13 +209,13 @@
             <li>Firebase and Google privacy policies: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</li>
           </ul>
 
-          <h2 id="en-children">5. Children</h2>
+          <h2 id="en-children">6. Children</h2>
           <p>Nostalgia Launcher is <strong>not directed to children under 13</strong> (or the equivalent minimum age where you live). We do not knowingly collect personal information from children.</p>
 
-          <h2 id="en-retention">6. Data retention and deletion</h2>
+          <h2 id="en-retention">7. Data retention and deletion</h2>
           <p>Your layouts, customizations, imported images and settings are stored on your device. You can delete all of it at any time by choosing <strong>Clear storage</strong> in the app's page in Android Settings, or by uninstalling Nostalgia Launcher. Exported backup files stay under your control wherever you saved them.</p>
 
-          <h2 id="en-changes">7. Changes and contact</h2>
+          <h2 id="en-changes">8. Changes and contact</h2>
           <p>We may update this policy when features or regulations change. The latest version is always published on this page with its effective date.</p>
           <p>For any privacy questions, contact <a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a>.</p>
         </article>
