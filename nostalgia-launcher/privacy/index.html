@@ -110,13 +110,14 @@
           <h3>Dữ liệu thu thập và mục đích</h3>
           <ul>
             <li><strong>Báo cáo sự cố (Crashlytics).</strong> Thu thập thông tin lỗi khi ứng dụng gặp sự cố, phiên bản ứng dụng và Android, trạng thái cơ bản của thiết bị và một mã cài đặt ngẫu nhiên, nhằm tìm nguyên nhân lỗi và cải thiện độ ổn định.</li>
-            <li><strong>Thống kê sử dụng (Analytics).</strong> Chỉ ghi nhận một số sự kiện ở mức tính năng — chọn phong cách Classic hoặc Modern, chọn hiệu ứng Live Tile, mở khoá nội dung bằng quảng cáo có thưởng, kết quả thành công hay thất bại khi xuất hoặc nhập bản sao lưu — để đo độ tin cậy và cải thiện trải nghiệm. <strong>Ứng dụng không bao giờ ghi nhận hay gửi tên các ứng dụng bạn cài đặt, nội dung thông báo, danh bạ, ảnh cá nhân hay tên widget.</strong></li>
+            <li><strong>Thống kê sử dụng (Analytics).</strong> Ứng dụng chủ động ghi nhận một số ít sự kiện ở mức tính năng — chọn phong cách Classic hoặc Modern, chọn hiệu ứng Live Tile, mở khoá nội dung bằng quảng cáo có thưởng, kết quả thành công hay thất bại khi xuất hoặc nhập bản sao lưu — để đo độ tin cậy và cải thiện trải nghiệm. <strong>Ứng dụng không bao giờ ghi nhận hay gửi tên các ứng dụng bạn cài đặt, nội dung thông báo, danh bạ, ảnh cá nhân hay tên widget.</strong></li>
+            <li><strong>Thông tin Firebase tự động thu thập.</strong> Ngoài các sự kiện trên, Firebase Analytics tự động ghi nhận một số thông tin chung: một mã cài đặt ngẫu nhiên của ứng dụng (không phải mã nhận dạng quảng cáo), các sự kiện như lần mở đầu tiên, phiên sử dụng và cập nhật ứng dụng, model thiết bị, phiên bản Android, ngôn ngữ, và quốc gia/khu vực gần đúng suy ra từ địa chỉ IP. Các dữ liệu này không gắn với tên, email hay danh tính của bạn.</li>
           </ul>
 
           <h3>Không dùng cho quảng cáo, không bán hay chia sẻ</h3>
           <ul>
             <li>Firebase Analytics được cấu hình để <strong>không thu thập mã nhận dạng quảng cáo</strong> và tắt toàn bộ tín hiệu phục vụ quảng cáo và cá nhân hoá quảng cáo.</li>
-            <li>Dữ liệu được mã hoá khi truyền đi và <strong>không được bán hay chia sẻ</strong> với bên thứ ba.</li>
+            <li>Dữ liệu được mã hoá khi truyền đi và <strong>không được bán hay chia sẻ</strong> với bên thứ ba, ngoại trừ Google với vai trò nhà cung cấp dịch vụ xử lý dữ liệu thay cho chúng tôi.</li>
           </ul>
 
           <h3>Ngừng thu thập và yêu cầu xoá dữ liệu</h3>
@@ -169,13 +170,14 @@
           <h3>What is collected and why</h3>
           <ul>
             <li><strong>Crash reports (Crashlytics).</strong> Error details when the app crashes, app and Android version, basic device state and a random installation ID, used to find the cause of crashes and improve stability.</li>
-            <li><strong>Usage statistics (Analytics).</strong> Only a small set of feature-level events — choosing the Classic or Modern style, choosing a Live Tile effect, unlocking content with a rewarded ad, and whether a backup export or import succeeded — used to measure reliability and improve the experience. <strong>The app never records or sends the names of apps you install, notification content, contacts, personal photos or widget names.</strong></li>
+            <li><strong>Usage statistics (Analytics).</strong> The app itself logs only a small set of feature-level events — choosing the Classic or Modern style, choosing a Live Tile effect, unlocking content with a rewarded ad, and whether a backup export or import succeeded — used to measure reliability and improve the experience. <strong>The app never records or sends the names of apps you install, notification content, contacts, personal photos or widget names.</strong></li>
+            <li><strong>Information Firebase collects automatically.</strong> In addition to those events, Firebase Analytics automatically records some general information: a random app installation ID (not the advertising ID), events such as first open, sessions and app updates, device model, Android version, language, and approximate country or region derived from your IP address. This data is not linked to your name, email or identity.</li>
           </ul>
 
           <h3>Not used for advertising, never sold or shared</h3>
           <ul>
             <li>Firebase Analytics is configured to <strong>not collect the advertising ID</strong>, with all advertising and ad personalization signals turned off.</li>
-            <li>Data is encrypted in transit and is <strong>never sold or shared</strong> with third parties.</li>
+            <li>Data is encrypted in transit and is <strong>never sold or shared</strong> with third parties, other than Google acting as our service provider to process it on our behalf.</li>
           </ul>
 
           <h3>Stopping collection and deletion requests</h3>
