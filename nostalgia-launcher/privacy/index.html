@@ -3,564 +3,207 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — Nostalgia Launcher | HMST Studio</title>
-  <meta name="description" content="Chính sách Quyền riêng tư / Privacy Policy for Nostalgia Launcher (com.hmst.nostalgialauncher) by HMST Studio.">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f8fa;
-      --surface: #ffffff;
-      --surface-subtle: #f1f5f9;
-      --text: #111827;
-      --muted: #4b5563;
-      --border: #e5e7eb;
-      --accent: #0078d4;
-      --accent-hover: #005a9e;
-      --accent-soft: rgba(0, 120, 212, 0.1);
-      --code-bg: #eef2f7;
-      --shadow: 0 8px 30px rgba(17, 24, 39, 0.06);
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b0f17;
-        --surface: #131926;
-        --surface-subtle: #1b2333;
-        --text: #f3f4f6;
-        --muted: #9ca3af;
-        --border: #263042;
-        --accent: #4ba3ff;
-        --accent-hover: #7cc0ff;
-        --accent-soft: rgba(75, 163, 255, 0.14);
-        --code-bg: #1e293b;
-        --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
-      }
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .topbar {
-      border-bottom: 1px solid var(--border);
-      background: var(--surface);
-    }
-
-    .topbar-inner {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .back-link {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .back-link:hover {
-      text-decoration: underline;
-    }
-
-    .lang-nav {
-      display: inline-flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .pill {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.875rem;
-      font-weight: 600;
-      text-decoration: none;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid transparent;
-      transition: background-color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .pill:hover {
-      border-color: var(--accent);
-    }
-
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 36px 20px 64px;
-    }
-
-    .doc-header {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-      box-shadow: var(--shadow);
-      margin-bottom: 28px;
-    }
-
-    .doc-header h1 {
-      margin: 0 0 8px;
-      font-size: clamp(1.5rem, 3.6vw, 2.1rem);
-      line-height: 1.25;
-      letter-spacing: -0.02em;
-    }
-
-    .doc-subtitle {
-      margin: 0 0 20px;
-      color: var(--muted);
-      font-size: 0.98rem;
-    }
-
-    .meta-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 12px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-    }
-
-    .meta-item {
-      background: var(--surface-subtle);
-      border-radius: 10px;
-      padding: 10px 14px;
-    }
-
-    .meta-label {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      color: var(--muted);
-      margin-bottom: 2px;
-    }
-
-    .meta-value {
-      font-size: 0.95rem;
-      font-weight: 600;
-      word-break: break-word;
-    }
-
-    .policy-section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-      box-shadow: var(--shadow);
-      margin-bottom: 28px;
-    }
-
-    .section-badge {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 8px;
-    }
-
-    h2 {
-      margin: 0 0 18px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-      font-size: 1.55rem;
-      letter-spacing: -0.01em;
-    }
-
-    h3 {
-      margin: 26px 0 10px;
-      font-size: 1.15rem;
-      color: var(--text);
-    }
-
-    p {
-      margin: 0 0 12px;
-    }
-
-    ul {
-      margin: 8px 0 14px;
-      padding-left: 22px;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    li ul {
-      margin-top: 8px;
-      margin-bottom: 4px;
-    }
-
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.88em;
-      background: var(--code-bg);
-      padding: 2px 6px;
-      border-radius: 5px;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: underline;
-      text-underline-offset: 2px;
-    }
-
-    a:hover {
-      color: var(--accent-hover);
-    }
-
-    footer {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 0 20px 40px;
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.875rem;
-    }
-
-    @media (max-width: 600px) {
-      .doc-header,
-      .policy-section {
-        padding: 20px;
-      }
-    }
-
-    @media print {
-      body {
-        background: #ffffff;
-        color: #000000;
-      }
-
-      .topbar,
-      .lang-nav {
-        display: none;
-      }
-
-      .doc-header,
-      .policy-section {
-        box-shadow: none;
-        border: 1px solid #cccccc;
-        break-inside: avoid-page;
-      }
-
-      a {
-        color: #000000;
-      }
-    }
-  </style>
+  <title>Privacy Policy — Nostalgia Launcher</title>
+  <meta name="title-vi" content="Chính sách quyền riêng tư — Nostalgia Launcher">
+  <meta name="title-en" content="Privacy Policy — Nostalgia Launcher">
+  <meta name="description" content="How Nostalgia Launcher by HMST Studio handles your data, device permissions, ads and diagnostics.">
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12161f" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://hunghanguyen.github.io/nostalgia-launcher/privacy/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js"></script>
 </head>
 <body>
   <header class="topbar">
-    <div class="topbar-inner">
-      <a class="back-link" href="../../">&larr; HMST Studio</a>
-      <nav class="lang-nav" aria-label="Language jump links">
-        <a class="pill" href="#vi">Tiếng Việt</a>
-        <a class="pill" href="#en">English</a>
-      </nav>
+    <div class="wrap">
+      <a class="studio-link" href="/">HMST Studio</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set-lang="vi" aria-pressed="false">Tiếng Việt</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="doc-header">
-      <h1>Chính sách Quyền riêng tư / Privacy Policy</h1>
-      <p class="doc-subtitle">
-        Nostalgia Launcher — Thông tin minh bạch về xử lý dữ liệu, quyền thiết bị, quảng cáo và chẩn đoán ứng dụng.
-      </p>
-
-      <div class="meta-grid">
-        <div class="meta-item">
-          <span class="meta-label">Ứng dụng / Application</span>
-          <span class="meta-value">Nostalgia Launcher (<code>com.hmst.nostalgialauncher</code>)</span>
+  <main class="wrap">
+    <section class="doc-head">
+      <p class="doc-app">Nostalgia Launcher</p>
+      <h1 class="doc-title">
+        <span data-only="vi">Chính sách quyền riêng tư</span>
+        <span data-only="en">Privacy Policy</span>
+      </h1>
+      <dl class="doc-meta">
+        <div>
+          <dt><span data-only="vi">Nhà phát triển</span><span data-only="en">Developer</span></dt>
+          <dd>HMST Studio</dd>
         </div>
-        <div class="meta-item">
-          <span class="meta-label">Nhà phát triển / Developer</span>
-          <span class="meta-value">HMST Studio</span>
+        <div>
+          <dt><span data-only="vi">Ngày hiệu lực</span><span data-only="en">Effective date</span></dt>
+          <dd><span data-only="vi">8 tháng 12, 2026</span><span data-only="en">December 8, 2026</span></dd>
         </div>
-        <div class="meta-item">
-          <span class="meta-label">Email liên hệ / Contact Email</span>
-          <span class="meta-value"><a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a></span>
+        <div>
+          <dt><span data-only="vi">Liên hệ</span><span data-only="en">Contact</span></dt>
+          <dd><a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a></dd>
         </div>
-        <div class="meta-item">
-          <span class="meta-label">Ngày hiệu lực / Effective Date</span>
-          <span class="meta-value">2026-12-08</span>
-        </div>
-      </div>
+      </dl>
     </section>
 
-    <article id="vi" class="policy-section" lang="vi">
-      <span class="section-badge">Phiên bản Tiếng Việt</span>
-      <h2>Tiếng Việt</h2>
+    <div class="doc-layout">
+      <nav class="toc" data-only="vi" lang="vi" aria-label="Mục lục">
+        <p>Nội dung</p>
+        <ol>
+          <li><a href="#vi-tong-quan">1. Tổng quan</a></li>
+          <li><a href="#vi-cuc-bo">2. Dữ liệu xử lý trên thiết bị</a></li>
+          <li><a href="#vi-quang-cao">3. Quảng cáo</a></li>
+          <li><a href="#vi-chan-doan">4. Báo cáo sự cố và thống kê</a></li>
+          <li><a href="#vi-tre-em">5. Trẻ em</a></li>
+          <li><a href="#vi-luu-giu">6. Lưu giữ và xoá dữ liệu</a></li>
+          <li><a href="#vi-thay-doi">7. Thay đổi và liên hệ</a></li>
+        </ol>
+      </nav>
+      <nav class="toc" data-only="en" lang="en" aria-label="Contents">
+        <p>Contents</p>
+        <ol>
+          <li><a href="#en-overview">1. Overview</a></li>
+          <li><a href="#en-on-device">2. Data processed on your device</a></li>
+          <li><a href="#en-ads">3. Advertising</a></li>
+          <li><a href="#en-diagnostics">4. Crash reports and usage statistics</a></li>
+          <li><a href="#en-children">5. Children</a></li>
+          <li><a href="#en-retention">6. Data retention and deletion</a></li>
+          <li><a href="#en-changes">7. Changes and contact</a></li>
+        </ol>
+      </nav>
 
-      <h3>1. Tổng quan</h3>
-      <p>
-        Nostalgia Launcher là ứng dụng màn hình chính (Home Launcher) dành cho Android. Chúng tôi tôn trọng quyền riêng tư của bạn: ứng dụng <strong>không yêu cầu tạo tài khoản</strong>, <strong>không vận hành máy chủ lưu trữ dữ liệu cá nhân</strong>, và xử lý phần lớn dữ liệu hoàn toàn <strong>cục bộ trên thiết bị của bạn</strong>.
-      </p>
+      <div>
+        <article class="policy" lang="vi" data-only="vi">
+          <p class="policy-lang-title">Tiếng Việt</p>
 
-      <h3>2. Dữ liệu được xử lý cục bộ trên thiết bị</h3>
-      <p>
-        Các quyền sau đây chỉ được sử dụng nhằm cung cấp tính năng của launcher và dữ liệu <strong>không bao giờ được gửi tới máy chủ của chúng tôi</strong>:
-      </p>
-      <ul>
-        <li>
-          <strong>Danh sách ứng dụng &amp; Widget đã cài đặt:</strong> Dùng để hiển thị Start Screen, danh sách ứng dụng (App List), hỗ trợ Work Profile, áp dụng Icon Pack và nhúng Android Widget.
-        </li>
-        <li>
-          <strong>Quyền truy cập thông báo (<code>NotificationListenerService</code> — tuỳ chọn):</strong> Nếu bạn chủ động cấp quyền cho tính năng Live Tile thông báo, ứng dụng chỉ đọc tiêu đề, nội dung tóm tắt và số lượng thông báo đang hoạt động để hiển thị trên ô Tile. <strong>Dữ liệu thông báo chỉ được xử lý tạm thời trên bộ nhớ RAM, không được ghi xuống bộ nhớ lưu trữ của thiết bị và không được truyền ra ngoài.</strong> Bạn có thể chọn mức hiển thị (<em>Hiện nội dung</em>, <em>Chỉ hiện người gửi</em>, hoặc <em>Chỉ hiện số đếm</em>) trong Cài đặt, hoặc thu hồi quyền bất cứ lúc nào trong Cài đặt hệ thống Android.
-        </li>
-        <li>
-          <strong>Danh bạ (<code>READ_CONTACTS</code> — tuỳ chọn):</strong> Chỉ được yêu cầu khi bạn thêm hoặc bật <strong>People Live Tile</strong>. Ảnh đại diện và tên liên hệ chỉ được đọc <strong>cục bộ</strong> trên thiết bị để hiển thị ô ghép avatar, không sao chép hay chia sẻ ra ngoài.
-        </li>
-        <li>
-          <strong>Lịch (<code>READ_CALENDAR</code> — tuỳ chọn):</strong> Chỉ được yêu cầu khi bạn bật hiển thị sự kiện sắp tới trên <strong>Clock &amp; Calendar Live Tile</strong>. Sự kiện lịch chỉ được đọc <strong>cục bộ</strong> trên thiết bị và không được gửi đi đâu.
-        </li>
-        <li>
-          <strong>Ảnh do bạn chọn (Ảnh nền, Photos Tile, Icon tuỳ chỉnh):</strong> Khi bạn chọn ảnh thông qua Android Photo Picker, ứng dụng tạo một bản sao đã thu nhỏ trong thư mục lưu trữ riêng tư của ứng dụng trên thiết bị để hiển thị ổn định. Ảnh không được tải lên bất kỳ máy chủ nào.
-        </li>
-        <li>
-          <strong>Sao lưu &amp; Khôi phục (Backup &amp; Restore):</strong> Khi bạn xuất bố cục và cài đặt ra file JSON thông qua Storage Access Framework (SAF) của Android, <strong>file sao lưu chỉ được lưu tại vị trí do chính bạn chọn</strong> (bộ nhớ máy hoặc nhà cung cấp lưu trữ bạn chọn trong hộp thoại hệ thống). File sao lưu không bao gồm hình ảnh tự chọn.
-        </li>
-      </ul>
+          <h2 id="vi-tong-quan">1. Tổng quan</h2>
+          <p>Nostalgia Launcher là ứng dụng màn hình chính (launcher) cho Android. Ứng dụng <strong>không yêu cầu tạo tài khoản</strong>, chúng tôi <strong>không vận hành máy chủ lưu trữ dữ liệu cá nhân</strong>, và phần lớn dữ liệu được xử lý <strong>ngay trên thiết bị của bạn</strong>.</p>
 
-      <h3>3. Quảng cáo, Google AdMob &amp; Advertising ID</h3>
-      <p>
-        Nostalgia Launcher là ứng dụng miễn phí có hỗ trợ quảng cáo thông qua <strong>Google AdMob</strong> (chỉ hiển thị tại các màn hình phụ như Cài đặt, Tuỳ biến Tile và Kho Theme; không hiển thị quảng cáo trên Start Screen hoặc App List).
-      </p>
-      <ul>
-        <li>
-          Trước khi khởi tạo SDK quảng cáo, ứng dụng sử dụng <strong>Google User Messaging Platform (UMP)</strong> để xin sự đồng ý (consent) theo quy định tại khu vực của bạn (như EEA, Vương quốc Anh và một số bang Hoa Kỳ).
-        </li>
-        <li>
-          Khi quảng cáo được phép hoạt động, <strong>Google Mobile Ads SDK (AdMob)</strong> có thể thu thập và xử lý một số dữ liệu thiết bị để phân phối, đo lường và chống gian lận quảng cáo, bao gồm <strong>Advertising ID (<code>AD_ID</code>)</strong>, địa chỉ IP, thông tin thiết bị, dữ liệu tương tác quảng cáo và thông tin chẩn đoán/lỗi.
-        </li>
-        <li>
-          Bạn có thể quản lý hoặc thay đổi lựa chọn quyền riêng tư quảng cáo bất cứ lúc nào tại <strong>Cài đặt &rarr; Tuỳ chọn quyền riêng tư quảng cáo</strong> (khi khu vực áp dụng), hoặc đặt lại/xoá Advertising ID trong Cài đặt Google trên thiết bị Android.
-        </li>
-        <li>
-          Xem thêm cách Google sử dụng dữ liệu:
-          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
-          và
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
-        </li>
-      </ul>
-
-      <h3>4. Báo cáo sự cố &amp; Thống kê sử dụng ẩn danh (Firebase Crashlytics &amp; Firebase Analytics)</h3>
-      <p>
-        Để duy trì độ ổn định, phát hiện lỗi nhanh chóng và cải thiện chất lượng tính năng, Nostalgia Launcher sử dụng <strong>Firebase Crashlytics</strong> và <strong>Firebase Analytics</strong> (do Google cung cấp). Hai dịch vụ này <strong>luôn bật</strong> trên bản phát hành và hoạt động độc lập với hệ thống quảng cáo:
-      </p>
-      <ul>
-        <li>
-          <strong>Dữ liệu thu thập &amp; Mục đích:</strong>
+          <h2 id="vi-cuc-bo">2. Dữ liệu được xử lý trên thiết bị</h2>
+          <p>Các dữ liệu và quyền dưới đây chỉ dùng để cung cấp tính năng của launcher và <strong>không bao giờ được gửi tới máy chủ của chúng tôi</strong>.</p>
           <ul>
-            <li>
-              <strong>Firebase Crashlytics (nhật ký sự cố &amp; chẩn đoán — Crash logs, Diagnostics):</strong> Thu thập dấu vết lỗi (stack trace), phiên bản ứng dụng/Android, trạng thái cơ bản của thiết bị và mã định danh cài đặt Crashlytics nhằm chẩn đoán nguyên nhân crash và cải thiện độ ổn định.
-            </li>
-            <li>
-              <strong>Firebase Analytics (tương tác ứng dụng ẩn danh — App interactions):</strong> Chỉ ghi nhận một số sự kiện tổng hợp ở mức sản phẩm (chọn phong cách Classic/Modern, chọn hiệu ứng Live Tile, mở khoá mục Rewarded bằng mã mục tích hợp sẵn, trạng thái thành công/thất bại khi xuất hoặc nhập sao lưu) để đo lường độ tin cậy và cải thiện trải nghiệm. <strong>Ứng dụng tuyệt đối không ghi nhận hay gửi tên/gói ứng dụng bạn cài đặt, nội dung thông báo, danh bạ, ảnh cá nhân hay tên widget.</strong>
-            </li>
+            <li><strong>Ứng dụng và widget đã cài đặt.</strong> Dùng để hiển thị màn hình Start, danh sách ứng dụng, hồ sơ công việc (Work Profile), gói biểu tượng (icon pack) và widget Android.</li>
+            <li><strong>Quyền truy cập thông báo (tuỳ chọn).</strong> Nếu bạn cấp quyền cho Live Tile thông báo, ứng dụng chỉ đọc tiêu đề, nội dung tóm tắt và số lượng thông báo đang hiển thị để cập nhật ô Tile. <strong>Dữ liệu thông báo chỉ được giữ tạm trong bộ nhớ RAM, không ghi vào bộ nhớ lưu trữ và không rời khỏi thiết bị.</strong> Bạn có thể chọn mức hiển thị (Hiện nội dung, Chỉ hiện người gửi, hoặc Chỉ hiện số đếm) trong Cài đặt của ứng dụng, hoặc thu hồi quyền bất cứ lúc nào trong Cài đặt hệ thống Android.</li>
+            <li><strong>Danh bạ (tuỳ chọn).</strong> Chỉ được yêu cầu khi bạn thêm hoặc bật ô Tile Danh bạ (People). Tên và ảnh đại diện liên hệ được đọc trên thiết bị để hiển thị ô ghép ảnh, không được sao chép hay chia sẻ ra ngoài.</li>
+            <li><strong>Lịch (tuỳ chọn).</strong> Chỉ được yêu cầu khi bạn bật hiển thị sự kiện sắp tới trên ô Tile Đồng hồ &amp; Lịch. Sự kiện lịch được đọc trên thiết bị và không được gửi đi đâu.</li>
+            <li><strong>Ảnh do bạn chọn (ảnh nền, ô Tile Ảnh, biểu tượng tuỳ chỉnh).</strong> Khi bạn chọn ảnh qua trình chọn ảnh của Android, ứng dụng lưu một bản sao đã thu nhỏ trong vùng lưu trữ riêng của ứng dụng để hiển thị ổn định. Ảnh không được tải lên bất kỳ máy chủ nào.</li>
+            <li><strong>Sao lưu và khôi phục.</strong> Khi bạn xuất bố cục và cài đặt ra file, <strong>file sao lưu chỉ được lưu tại vị trí do bạn chọn</strong> trong hộp thoại của hệ thống (bộ nhớ máy hoặc dịch vụ lưu trữ bạn chọn). File sao lưu không chứa ảnh do bạn chọn.</li>
           </ul>
-        </li>
-        <li>
-          <strong>Không dùng cho quảng cáo, không bán hay chia sẻ:</strong>
+
+          <h2 id="vi-quang-cao">3. Quảng cáo</h2>
+          <p>Nostalgia Launcher là ứng dụng miễn phí, có quảng cáo do <strong>Google AdMob</strong> cung cấp. Quảng cáo chỉ xuất hiện ở các màn hình phụ như Cài đặt, Tuỳ biến ô và Kho giao diện — <strong>không bao giờ</strong> xuất hiện trên màn hình Start hoặc danh sách ứng dụng.</p>
           <ul>
-            <li>
-              Firebase Analytics đã tắt hoàn toàn việc thu thập Advertising ID (<code>google_analytics_adid_collection_enabled=false</code>) và tắt mọi tín hiệu quảng cáo (<code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization_signals = false</code>).
-            </li>
-            <li>
-              Dữ liệu Crashlytics và Analytics được mã hoá khi truyền tải (HTTPS/TLS) và <strong>không được bán hay chia sẻ</strong> với bên thứ ba.
-            </li>
+            <li>Trước khi tải quảng cáo, ứng dụng dùng nền tảng xin đồng ý của Google (User Messaging Platform) để hỏi ý kiến bạn ở những nơi pháp luật yêu cầu, như Khu vực Kinh tế Châu Âu, Vương quốc Anh và một số bang của Hoa Kỳ.</li>
+            <li>Khi quảng cáo được phép hoạt động, Google AdMob có thể thu thập và xử lý dữ liệu thiết bị để hiển thị, đo lường và chống gian lận quảng cáo, gồm <strong>mã nhận dạng quảng cáo (Advertising ID)</strong>, địa chỉ IP, thông tin thiết bị, tương tác với quảng cáo và thông tin chẩn đoán.</li>
+            <li>Bạn có thể xem lại hoặc thay đổi lựa chọn bất cứ lúc nào tại <strong>Cài đặt › Tuỳ chọn quyền riêng tư quảng cáo</strong> trong ứng dụng (khi khu vực của bạn áp dụng), hoặc đặt lại/xoá mã nhận dạng quảng cáo trong phần Google của Cài đặt Android.</li>
+            <li>Tìm hiểu cách Google sử dụng dữ liệu: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a> và <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</li>
           </ul>
-        </li>
-        <li>
-          <strong>Ngừng thu thập &amp; Yêu cầu xoá dữ liệu:</strong>
+
+          <h2 id="vi-chan-doan">4. Báo cáo sự cố và thống kê sử dụng</h2>
+          <p>Để giữ ứng dụng ổn định, phát hiện lỗi sớm và cải thiện tính năng, Nostalgia Launcher dùng <strong>Firebase Crashlytics</strong> và <strong>Firebase Analytics</strong> của Google. Hai dịch vụ này <strong>luôn bật</strong> trong bản phát hành và hoạt động độc lập với quảng cáo.</p>
+
+          <h3>Dữ liệu thu thập và mục đích</h3>
           <ul>
-            <li>
-              Bạn có thể ngừng việc thu thập dữ liệu sự cố và thống kê bất cứ lúc nào bằng cách <strong>gỡ cài đặt Nostalgia Launcher</strong> khỏi thiết bị.
-            </li>
-            <li>
-              Nếu bạn cần hỗ trợ hoặc yêu cầu xoá dữ liệu liên quan, vui lòng liên hệ qua email
-              <strong><a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a></strong>.
-            </li>
+            <li><strong>Báo cáo sự cố (Crashlytics).</strong> Thu thập thông tin lỗi khi ứng dụng gặp sự cố, phiên bản ứng dụng và Android, trạng thái cơ bản của thiết bị và một mã cài đặt ngẫu nhiên, nhằm tìm nguyên nhân lỗi và cải thiện độ ổn định.</li>
+            <li><strong>Thống kê sử dụng (Analytics).</strong> Chỉ ghi nhận một số sự kiện ở mức tính năng — chọn phong cách Classic hoặc Modern, chọn hiệu ứng Live Tile, mở khoá nội dung bằng quảng cáo có thưởng, kết quả thành công hay thất bại khi xuất hoặc nhập bản sao lưu — để đo độ tin cậy và cải thiện trải nghiệm. <strong>Ứng dụng không bao giờ ghi nhận hay gửi tên các ứng dụng bạn cài đặt, nội dung thông báo, danh bạ, ảnh cá nhân hay tên widget.</strong></li>
           </ul>
-        </li>
-        <li>
-          <strong>Chính sách quyền riêng tư của Google &amp; Firebase:</strong>
-          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
-          và
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
-        </li>
-      </ul>
 
-      <h3>5. Trẻ em</h3>
-      <p>
-        Nostalgia Launcher <strong>không hướng tới trẻ em dưới 13 tuổi</strong> (hoặc độ tuổi tối thiểu tương đương theo luật pháp địa phương) và chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em.
-      </p>
-
-      <h3>6. Lưu giữ &amp; Xoá dữ liệu</h3>
-      <p>
-        Toàn bộ bố cục, tuỳ chỉnh, ảnh đã nhập và cài đặt ứng dụng được lưu cục bộ trên thiết bị của bạn. Bạn có thể xoá hoàn toàn dữ liệu này bất cứ lúc nào bằng cách chọn <strong>Xoá dữ liệu (Clear storage)</strong> trong Cài đặt ứng dụng của Android hoặc gỡ cài đặt Nostalgia Launcher. Các file sao lưu JSON đã xuất do bạn tự quản lý tại vị trí lưu bạn đã chọn.
-      </p>
-
-      <h3>7. Thay đổi chính sách &amp; Liên hệ</h3>
-      <p>
-        Chúng tôi có thể cập nhật Chính sách Quyền riêng tư này khi tính năng hoặc quy định thay đổi. Phiên bản mới nhất sẽ luôn được đăng tải tại trang này kèm ngày hiệu lực cập nhật.
-      </p>
-      <p>
-        Mọi câu hỏi về quyền riêng tư, vui lòng liên hệ:
-        <strong><a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a></strong>.
-      </p>
-    </article>
-
-    <article id="en" class="policy-section" lang="en">
-      <span class="section-badge">English Version</span>
-      <h2>English</h2>
-
-      <h3>1. Overview</h3>
-      <p>
-        Nostalgia Launcher is an Android Home Launcher application. We respect your privacy: the app <strong>does not require an account</strong>, <strong>does not operate a backend server to collect personal data</strong>, and processes core launcher data <strong>locally on your device</strong>.
-      </p>
-
-      <h3>2. Data Processed Locally on Your Device</h3>
-      <p>
-        The following permissions and data are used solely to provide launcher functionality and <strong>are never transmitted to our servers</strong>:
-      </p>
-      <ul>
-        <li>
-          <strong>Installed Apps &amp; Widgets:</strong> Used to render the Start Screen, App List, Work Profile badges, third-party Icon Packs, and embedded Android App Widgets.
-        </li>
-        <li>
-          <strong>Notification Access (<code>NotificationListenerService</code> — optional):</strong> If you opt in to Notification Live Tiles, the app reads active notification counts, sender titles, and summaries solely to display Live Tile updates. <strong>Notification data is processed strictly in volatile memory (RAM), is never written to persistent storage, and is never sent off your device.</strong> You can choose between <em>Show content</em>, <em>Sender only</em>, or <em>Count only</em> in Settings, or revoke access at any time in Android System Settings.
-        </li>
-        <li>
-          <strong>Contacts (<code>READ_CONTACTS</code> — optional):</strong> Requested only if you add or enable the <strong>People Live Tile</strong>. Contact names and thumbnails are read <strong>locally</strong> on your device to render the avatar mosaic and are never uploaded or shared.
-        </li>
-        <li>
-          <strong>Calendar (<code>READ_CALENDAR</code> — optional):</strong> Requested only if you enable upcoming calendar events on the <strong>Clock &amp; Calendar Live Tile</strong>. Calendar entries are read <strong>locally</strong> on your device and never leave your device.
-        </li>
-        <li>
-          <strong>User-Selected Images (Wallpapers, Photos Tile, Custom Tile Icons):</strong> Images selected via the Android Photo Picker are copied and resized into the app's private local storage directory for reliable offline rendering. They are never uploaded to any server.
-        </li>
-        <li>
-          <strong>Backup &amp; Restore:</strong> Layout and settings backups exported as JSON via Android's Storage Access Framework (SAF) are <strong>saved strictly to the location you choose</strong> in the system file picker. Backups do not include user-selected images.
-        </li>
-      </ul>
-
-      <h3>3. Advertising, Google AdMob &amp; Advertising ID</h3>
-      <p>
-        Nostalgia Launcher is ad-supported via <strong>Google AdMob</strong> (ads appear only on secondary screens such as Settings, Tile Customize, and Theme Gallery — never on the Start Screen or App List).
-      </p>
-      <ul>
-        <li>
-          Before initializing the ads SDK, the app uses <strong>Google User Messaging Platform (UMP)</strong> to obtain consent where required (e.g., EEA, UK, and applicable US states).
-        </li>
-        <li>
-          When ads are enabled, the <strong>Google Mobile Ads SDK (AdMob)</strong> may collect and process device and usage data to serve, measure, and prevent fraud in ads, including the <strong>Android Advertising ID (<code>AD_ID</code>)</strong>, IP address, device information, ad interactions, and crash/diagnostics data.
-        </li>
-        <li>
-          You can review or update your ad consent choices at any time via <strong>Settings &rarr; Ad privacy options</strong> (where applicable), or reset/delete your Advertising ID in Android's Google Settings.
-        </li>
-        <li>
-          Learn more about how Google uses data from partner apps:
-          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
-          and
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
-        </li>
-      </ul>
-
-      <h3>4. Crash Reporting &amp; Anonymous Usage Statistics (Firebase Crashlytics &amp; Firebase Analytics)</h3>
-      <p>
-        To maintain app stability, identify crashes quickly, and improve product features, Nostalgia Launcher uses <strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong> (provided by Google). Both services are <strong>always enabled</strong> in release builds and operate independently of advertising:
-      </p>
-      <ul>
-        <li>
-          <strong>Data Collected &amp; Purpose:</strong>
+          <h3>Không dùng cho quảng cáo, không bán hay chia sẻ</h3>
           <ul>
-            <li>
-              <strong>Firebase Crashlytics (Crash logs &amp; Diagnostics):</strong> Collects crash stack traces, app/OS version, basic device state, and Crashlytics installation UUIDs solely to diagnose crashes and improve app stability.
-            </li>
-            <li>
-              <strong>Firebase Analytics (App interactions):</strong> Records only a small set of anonymous, feature-level product events (such as selecting Classic vs. Modern style, selecting a Live Tile effect, unlocking a built-in Rewarded item ID, or backup export/import success or failure) to measure reliability and improve features. <strong>The app never collects or transmits your installed app names/packages, notification contents, contacts, personal photos, or widget names.</strong>
-            </li>
+            <li>Firebase Analytics được cấu hình để <strong>không thu thập mã nhận dạng quảng cáo</strong> và tắt toàn bộ tín hiệu phục vụ quảng cáo và cá nhân hoá quảng cáo.</li>
+            <li>Dữ liệu được mã hoá khi truyền đi và <strong>không được bán hay chia sẻ</strong> với bên thứ ba.</li>
           </ul>
-        </li>
-        <li>
-          <strong>Not Used for Advertising &amp; Never Sold or Shared:</strong>
+
+          <h3>Ngừng thu thập và yêu cầu xoá dữ liệu</h3>
           <ul>
-            <li>
-              Firebase Analytics permanently disables Advertising ID collection (<code>google_analytics_adid_collection_enabled=false</code>) and all ad consent signals (<code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization_signals = false</code>).
-            </li>
-            <li>
-              Crashlytics and Analytics data are encrypted in transit (HTTPS/TLS) and are <strong>never sold or shared</strong> with third parties.
-            </li>
+            <li>Bạn có thể ngừng việc thu thập báo cáo sự cố và thống kê bất cứ lúc nào bằng cách <strong>gỡ cài đặt Nostalgia Launcher</strong>.</li>
+            <li>Nếu cần hỗ trợ hoặc muốn yêu cầu xoá dữ liệu liên quan, vui lòng gửi email tới <a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a>.</li>
+            <li>Chính sách quyền riêng tư của Firebase và Google: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a> và <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</li>
           </ul>
-        </li>
-        <li>
-          <strong>Stopping Collection &amp; Data Deletion Requests:</strong>
+
+          <h2 id="vi-tre-em">5. Trẻ em</h2>
+          <p>Nostalgia Launcher <strong>không dành cho trẻ em dưới 13 tuổi</strong> (hoặc độ tuổi tối thiểu tương đương theo luật địa phương). Chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em.</p>
+
+          <h2 id="vi-luu-giu">6. Lưu giữ và xoá dữ liệu</h2>
+          <p>Bố cục, tuỳ biến, ảnh đã nhập và cài đặt của ứng dụng đều được lưu trên thiết bị của bạn. Bạn có thể xoá toàn bộ dữ liệu này bất cứ lúc nào bằng cách chọn <strong>Xoá dữ liệu</strong> trong phần thông tin ứng dụng của Cài đặt Android, hoặc gỡ cài đặt Nostalgia Launcher. Các file sao lưu đã xuất do bạn tự quản lý tại vị trí bạn đã chọn.</p>
+
+          <h2 id="vi-thay-doi">7. Thay đổi chính sách và liên hệ</h2>
+          <p>Chúng tôi có thể cập nhật chính sách này khi tính năng hoặc quy định thay đổi. Phiên bản mới nhất luôn được đăng tại trang này cùng ngày hiệu lực.</p>
+          <p>Mọi câu hỏi về quyền riêng tư, vui lòng liên hệ <a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a>.</p>
+        </article>
+
+        <article class="policy" lang="en" data-only="en">
+          <p class="policy-lang-title">English</p>
+
+          <h2 id="en-overview">1. Overview</h2>
+          <p>Nostalgia Launcher is a home screen (launcher) app for Android. The app <strong>does not require an account</strong>, we <strong>do not operate servers that store personal data</strong>, and most data is processed <strong>on your device</strong>.</p>
+
+          <h2 id="en-on-device">2. Data processed on your device</h2>
+          <p>The data and permissions below are used only to provide launcher features and <strong>are never sent to our servers</strong>.</p>
           <ul>
-            <li>
-              You can stop all crash and usage data collection at any time by <strong>uninstalling Nostalgia Launcher</strong> from your device.
-            </li>
-            <li>
-              For data questions or deletion requests, please contact us at
-              <strong><a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a></strong>.
-            </li>
+            <li><strong>Installed apps and widgets.</strong> Used to show the Start screen, the app list, work profile apps, icon packs and Android widgets.</li>
+            <li><strong>Notification access (optional).</strong> If you grant access for notification Live Tiles, the app reads only the titles, short summaries and number of active notifications to update the tile. <strong>Notification data is kept only in memory, is never written to storage, and never leaves your device.</strong> You can choose what tiles show (Show content, Sender only or Count only) in the app's Settings, or revoke access at any time in Android Settings.</li>
+            <li><strong>Contacts (optional).</strong> Requested only when you add or turn on the People tile. Contact names and photos are read on your device to build the photo mosaic and are never copied or shared.</li>
+            <li><strong>Calendar (optional).</strong> Requested only when you turn on upcoming events for the Clock &amp; Calendar tile. Events are read on your device and never leave it.</li>
+            <li><strong>Images you choose (wallpapers, Photos tile, custom icons).</strong> When you pick an image with the Android photo picker, the app saves a resized copy in its private storage so it displays reliably. Images are never uploaded to any server.</li>
+            <li><strong>Backup and restore.</strong> When you export your layout and settings, <strong>the backup file is saved only where you choose</strong> in the system file dialog (device storage or a storage provider of your choice). Backups do not include images you selected.</li>
           </ul>
-        </li>
-        <li>
-          <strong>Google &amp; Firebase Privacy Policies:</strong>
-          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
-          and
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>.
-        </li>
-      </ul>
 
-      <h3>5. Children's Privacy</h3>
-      <p>
-        Nostalgia Launcher is <strong>not directed to children under 13</strong> (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children.
-      </p>
+          <h2 id="en-ads">3. Advertising</h2>
+          <p>Nostalgia Launcher is free and supported by ads from <strong>Google AdMob</strong>. Ads appear only on secondary screens such as Settings, Customize tile and the Theme gallery — <strong>never</strong> on the Start screen or the app list.</p>
+          <ul>
+            <li>Before loading ads, the app uses Google's consent platform (User Messaging Platform) to ask for your consent where the law requires it, such as the European Economic Area, the United Kingdom and certain US states.</li>
+            <li>When ads are allowed, Google AdMob may collect and process device data to serve, measure and prevent fraud in ads, including the <strong>advertising ID</strong>, IP address, device information, ad interactions and diagnostics.</li>
+            <li>You can review or change your choices at any time in the app under <strong>Settings › Ad privacy options</strong> (where applicable), or reset or delete your advertising ID in the Google section of Android Settings.</li>
+            <li>Learn how Google uses data: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</li>
+          </ul>
 
-      <h3>6. Data Retention &amp; Deletion</h3>
-      <p>
-        All layouts, customizations, imported images, and preferences are stored locally on your device. You can delete all locally stored app data at any time by clearing app storage in Android Settings or uninstalling Nostalgia Launcher. Any exported JSON backup files remain under your control at the storage location you selected.
-      </p>
+          <h2 id="en-diagnostics">4. Crash reports and usage statistics</h2>
+          <p>To keep the app stable, catch errors early and improve features, Nostalgia Launcher uses Google's <strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong>. Both are <strong>always on</strong> in release versions and work independently of advertising.</p>
 
-      <h3>7. Changes &amp; Contact</h3>
-      <p>
-        We may update this Privacy Policy from time to time to reflect app or legal updates. The latest version will always be published at this URL with an updated effective date.
-      </p>
-      <p>
-        If you have questions about this Privacy Policy, please contact:
-        <strong><a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a></strong>.
-      </p>
-    </article>
+          <h3>What is collected and why</h3>
+          <ul>
+            <li><strong>Crash reports (Crashlytics).</strong> Error details when the app crashes, app and Android version, basic device state and a random installation ID, used to find the cause of crashes and improve stability.</li>
+            <li><strong>Usage statistics (Analytics).</strong> Only a small set of feature-level events — choosing the Classic or Modern style, choosing a Live Tile effect, unlocking content with a rewarded ad, and whether a backup export or import succeeded — used to measure reliability and improve the experience. <strong>The app never records or sends the names of apps you install, notification content, contacts, personal photos or widget names.</strong></li>
+          </ul>
+
+          <h3>Not used for advertising, never sold or shared</h3>
+          <ul>
+            <li>Firebase Analytics is configured to <strong>not collect the advertising ID</strong>, with all advertising and ad personalization signals turned off.</li>
+            <li>Data is encrypted in transit and is <strong>never sold or shared</strong> with third parties.</li>
+          </ul>
+
+          <h3>Stopping collection and deletion requests</h3>
+          <ul>
+            <li>You can stop crash and usage data collection at any time by <strong>uninstalling Nostalgia Launcher</strong>.</li>
+            <li>For help or to request deletion of related data, email <a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a>.</li>
+            <li>Firebase and Google privacy policies: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">firebase.google.com/support/privacy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</li>
+          </ul>
+
+          <h2 id="en-children">5. Children</h2>
+          <p>Nostalgia Launcher is <strong>not directed to children under 13</strong> (or the equivalent minimum age where you live). We do not knowingly collect personal information from children.</p>
+
+          <h2 id="en-retention">6. Data retention and deletion</h2>
+          <p>Your layouts, customizations, imported images and settings are stored on your device. You can delete all of it at any time by choosing <strong>Clear storage</strong> in the app's page in Android Settings, or by uninstalling Nostalgia Launcher. Exported backup files stay under your control wherever you saved them.</p>
+
+          <h2 id="en-changes">7. Changes and contact</h2>
+          <p>We may update this policy when features or regulations change. The latest version is always published on this page with its effective date.</p>
+          <p>For any privacy questions, contact <a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a>.</p>
+        </article>
+      </div>
+    </div>
   </main>
 
-  <footer>
-    &copy; 2026 HMST Studio &middot; Nostalgia Launcher (<code>com.hmst.nostalgialauncher</code>)
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; 2026 HMST Studio</span>
+      <a href="/"><span data-only="vi">Tất cả ứng dụng</span><span data-only="en">All apps</span></a>
+    </div>
   </footer>
 </body>
 </html>

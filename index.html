@@ -3,197 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HMST Studio — Apps &amp; Privacy Policies</title>
-  <meta name="description" content="HMST Studio official support and privacy policy portal for Android applications.">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f6f8fa;
-      --surface: #ffffff;
-      --surface-subtle: #f0f4f8;
-      --text: #111827;
-      --muted: #4b5563;
-      --border: #e5e7eb;
-      --accent: #0078d4;
-      --accent-hover: #005a9e;
-      --accent-soft: rgba(0, 120, 212, 0.1);
-      --shadow: 0 8px 30px rgba(17, 24, 39, 0.06);
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b0f17;
-        --surface: #131926;
-        --surface-subtle: #1b2333;
-        --text: #f3f4f6;
-        --muted: #9ca3af;
-        --border: #263042;
-        --accent: #4ba3ff;
-        --accent-hover: #7cc0ff;
-        --accent-soft: rgba(75, 163, 255, 0.14);
-        --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
-      }
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 48px 20px;
-      flex: 1;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.875rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 6px 12px;
-      border-radius: 999px;
-      margin-bottom: 16px;
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: clamp(1.75rem, 4vw, 2.35rem);
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-    }
-
-    .subtitle {
-      margin: 0 0 32px;
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-      box-shadow: var(--shadow);
-      margin-bottom: 20px;
-    }
-
-    .card-header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
-    }
-
-    .card h2 {
-      margin: 0;
-      font-size: 1.25rem;
-    }
-
-    .pkg {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.82rem;
-      color: var(--muted);
-      background: var(--surface-subtle);
-      padding: 4px 10px;
-      border-radius: 6px;
-    }
-
-    .card p {
-      margin: 0 0 18px;
-      color: var(--muted);
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--accent);
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      padding: 10px 18px;
-      border-radius: 10px;
-      transition: background-color 0.15s ease;
-    }
-
-    .btn:hover {
-      background: var(--accent-hover);
-    }
-
-    a {
-      color: var(--accent);
-    }
-
-    .contact-card h2 {
-      font-size: 1.05rem;
-      margin-bottom: 8px;
-    }
-
-    .contact-card p {
-      margin: 0;
-    }
-
-    footer {
-      text-align: center;
-      padding: 20px;
-      color: var(--muted);
-      font-size: 0.875rem;
-      border-top: 1px solid var(--border);
-    }
-  </style>
+  <title>HMST Studio</title>
+  <meta name="description" content="HMST Studio — Android apps, privacy policies and developer contact.">
+  <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12161f" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js"></script>
 </head>
 <body>
-  <main class="container">
-    <span class="brand">HMST Studio</span>
-    <h1>Apps &amp; Legal Information</h1>
-    <p class="subtitle">
-      Trang thông tin chính thức, chính sách quyền riêng tư và hỗ trợ người dùng cho các ứng dụng Android của HMST Studio.
-    </p>
-
-    <section class="card">
-      <div class="card-header">
-        <h2>Nostalgia Launcher</h2>
-        <span class="pkg">com.hmst.nostalgialauncher</span>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="studio-link" href="/">HMST Studio</a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set-lang="vi" aria-pressed="false">Tiếng Việt</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">English</button>
       </div>
-      <p>
-        Ứng dụng màn hình chính (Home Launcher) phong cách Live Tile cho Android. Xem chi tiết cách dữ liệu được xử lý cục bộ, quyền tuỳ chọn, quảng cáo AdMob và Firebase Crashlytics/Analytics.
-      </p>
-      <a class="btn" href="./nostalgia-launcher/privacy/">
-        Chính sách Quyền riêng tư / Privacy Policy &rarr;
-      </a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="home-hero">
+      <h1 class="wordmark">HMST<span>Studio</span></h1>
+      <p class="home-lede" data-only="vi">Chúng tôi làm ứng dụng Android nhỏ gọn, tôn trọng quyền riêng tư. Trang này tập hợp thông tin, chính sách và cách liên hệ cho từng ứng dụng.</p>
+      <p class="home-lede" data-only="en">We make small, privacy-respecting Android apps. This is where each app's information, policies and support contact live.</p>
     </section>
 
-    <section class="card contact-card">
-      <h2>Liên hệ hỗ trợ / Developer Contact</h2>
-      <p>
-        Email: <a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a>
-      </p>
+    <section class="home-section" aria-labelledby="apps-heading">
+      <h2 id="apps-heading"><span data-only="vi">Ứng dụng</span><span data-only="en">Apps</span></h2>
+
+      <!--
+        To add a new product: copy one <li class="product"> block below,
+        then create /<product-slug>/privacy/index.html (see README.md).
+      -->
+      <ul class="product-list">
+        <li class="product">
+          <div>
+            <h3>Nostalgia Launcher</h3>
+            <p data-only="vi">Màn hình chính cho Android với lưới Live Tile, danh sách ứng dụng theo chữ cái và nhiều tuỳ biến.</p>
+            <p data-only="en">An Android home screen with a Live Tile grid, an alphabetical app list and deep customization.</p>
+          </div>
+          <div class="product-links">
+            <a href="/nostalgia-launcher/privacy/"><span data-only="vi">Chính sách quyền riêng tư</span><span data-only="en">Privacy policy</span></a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="home-section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading"><span data-only="vi">Liên hệ</span><span data-only="en">Contact</span></h2>
+      <div class="contact">
+        <a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a>
+        <span data-only="vi">Hỗ trợ, góp ý và câu hỏi về quyền riêng tư cho mọi ứng dụng.</span>
+        <span data-only="en">Support, feedback and privacy questions for any of our apps.</span>
+      </div>
     </section>
   </main>
 
-  <footer>
-    &copy; 2026 HMST Studio. All rights reserved.
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; 2026 HMST Studio</span>
+      <a href="mailto:hello.hmst.studio@gmail.com">hello.hmst.studio@gmail.com</a>
+    </div>
   </footer>
 </body>
 </html>
